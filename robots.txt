@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /portal
+
+Host: https://natenate9263.github.io/red-door-investments
+Sitemap: https://natenate9263.github.io/red-door-investments/sitemap.xml
